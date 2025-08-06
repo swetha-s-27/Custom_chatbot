@@ -1,0 +1,13 @@
+# Virtual Environment
+.venv/
+venv/
+
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# FAISS index (if you want to rebuild it on deployment)
+# faiss_index/
