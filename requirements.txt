@@ -7,3 +7,4 @@ langchain-community
 sentence-transformers              
 faiss-cpu
 pypdf
+nest-asyncio
